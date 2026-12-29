@@ -1,0 +1,54 @@
+Here are the exact visual and structural blueprints for the missing pages to take iLyte from a great prototype to a world-class, fully complete utility application.
+You don't need to overthink the layouts—just follow these structures using the clean card design system you’ve already built!
+## 1. Grid Status & Outage Checker Page (New Page)
+This is the page that sets iLyte apart from every other payment app. It helps users instantly diagnose why their power is off without having to call a technician.
+### **Screen Layout & Visuals:**
+ * **Header:**
+   * Title: Grid Status
+   * Subtitle: Check if the blackout is from your area or your meter.
+ * **Card 1: Your Area Status (The "Hero" Card)**
+   * A card with a colored banner at the top:
+     * **If Power is On/Normal:** Green background with a 🟢 Grid Online tag.
+     * **If there is a known outage:** Yellow/Red background with a 🔴 Outage Reported tag.
+   * **Text:** *"Ikeja, Lagos State — IKEDC is currently transmitting power normally to your grid zone."*
+ * **Card 2: Quick Diagnosis (Interactive Checklist)**
+   * Title: Troubleshoot Your Meter
+   * Add 3 simple checklist items with checkboxes:
+     1. *Are your neighbors' lights on?*
+     2. *Is your changeover switch set correctly?*
+     3. *Do you have active units loaded?*
+ * **Card 3: Official Disco Feed**
+   * Title: Disco Network Updates
+   * A clean feed card showing the latest official system status from their specific Disco (e.g., *"IKEDC: Maintenance ongoing on the Alausa 33KV feeder. Expected resolution: 4:00 PM today."*).
+## 2. The Success & Credit Delivery Screen
+This is the screen a user sees the second a transaction is completed. Instead of a boring "Transaction Successful" text, it should feel incredibly satisfying.
+### **Screen Layout & Visuals:**
+ * **The Hero Animation:**
+   * At the very top, design a large, beautifully styled yellow blooming thunderbolt icon. You can make this circle glow softly with a yellow drop-shadow to simulate a pulsing energy light.
+ * **The Success Message:**
+   * Header: Units Delivered!
+   * Subtitle: 38.5 units have been loaded directly to meter 45040237741.
+ * **Transaction Summary Card (Clean grey background box):**
+   * **Amount Paid:** ₦2,000.00
+   * **Tariff Rate:** ₦52/unit
+   * **Tokens/Units:** 36.5 units
+   * **Receipt ID:** LP-83928471
+ * **Primary Action Button:**
+   * A big, full-width yellow button at the bottom: **Go to Dashboard**
+## 3. Multiple Meters / Meter Management Screen
+Real-world users often buy electricity for different locations (e.g., *"Home"*, *"Office"*, or *"Parents' House"*). Adding a meter switcher makes your app incredibly premium.
+### **Screen Layout & Visuals:**
+ * **Header:**
+   * Title: My Meters
+   * Subtitle: Manage and switch between your electricity meters.
+ * **The Active Meter Card (Styled in your primary Yellow theme):**
+   * Label: ACTIVE METER (Small pill)
+   * Meter Name: **Home (Ikeja)**
+   * Meter Number: 45040237741
+   * Disco: Ikeja Electric (IKEDC)
+ * **The Saved Meters List (Clean white/grey cards):**
+   * Show 1 or 2 inactive meter cards (e.g., **"Dad's House — 45090128374"** or **"Office — 38201948271"**).
+   * Put a small Switch button next to them so users can swap active meters with one tap.
+ * **Secondary Action Button:**
+   * At the bottom of the list, a clean, dashed-border button: **+ Add New Meter** (which opens a simple modal to input a name, meter number, and select the Disco).
+Which of these three screens would you like to design and build first?

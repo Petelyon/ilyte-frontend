@@ -1,0 +1,5 @@
+{
+  "installCommand": "pnpm install --no-frozen-lockfile && pnpm rebuild esbuild",
+  "buildCommand": "cd artifacts/meter-app && npx vite build",
+  "outputDirectory": "artifacts/meter-app/dist/public"
+}
